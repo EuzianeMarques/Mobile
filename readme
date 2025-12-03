@@ -1,0 +1,15 @@
+Abra um terminal:
+
+cd backend
+npm install
+node index.js
+# deve criar backend/db/concessionaria.db e mostrar "Database created and seeded..."
+
+
+Em outro terminal, inicie o cliente:
+
+cd ..
+npm install
+npm run start
+
+use aluno@escola.com / 1234 para logar.
